@@ -44,3 +44,4 @@ Thumbs.db
 *.keras
 *.pt
 *.pth
+AGENTS.md
